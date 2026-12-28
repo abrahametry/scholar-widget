@@ -1,12 +1,6 @@
 {
-  "totalCitations": 184,
-  "hIndex": 7,
-  "i10Index": 5,
-  "years": [
-    { "year": 2021, "citations": 14 },
-    { "year": 2022, "citations": 28 },
-    { "year": 2023, "citations": 39 },
-    { "year": 2024, "citations": 47 },
-    { "year": 2025, "citations": 56 }
-  ]
+  "totalCitations": 671,
+  "hIndex": 13,
+  "i10Index": 20,
+  "years": []
 }
